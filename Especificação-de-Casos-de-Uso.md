@@ -9,170 +9,160 @@
 ## Histórico de Revisões
 | Data       | Versão | Autor  | Descrição |
 |------------|--------|--------|-----------|
-| (Conteúdo do histórico) | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+
+## Revisões do Documento
+| Data       | Versão | Nome do Revisão              | Informações de Contato |
+|------------|--------|--------------------|-------------------------|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
 
 ## Aprovação do Documento
 | Data       | Versão | Nome               | Informações de Contato |
 |------------|--------|--------------------|-------------------------|
-| (Conteúdo da aprovação) | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
 
 ---
 
-## Caso de Uso E1 - Adicionar Aluno
-- **Descrição:** Registra dados do aluno no sistema
-- **Atores:** 
-  - Primário: Secretário
-  - Secundário: Aluno, Professor
-- **Prioridade:** Alta
-- **Risco:** Baixo
-- **Pre-condições:**
-  - O secretário está com o sistema iniciado na tela principal.
-  - A taxa de filiação já foi paga.
-- **Trigger:** O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação.
-- **Fluxo de Eventos:**
-  1. O Aluno ou Professor solicita filiação de um aluno.
-  2. O Secretário seleciona a opção “Cadastrar Aluno” no sistema.
-  3. O Sistema exibe a tela de cadastro de alunos.
-  4. O Aluno ou Professor fornece os dados do aluno.
-  5. O Secretário insere os dados no sistema.
-  6. O Secretário seleciona a opção “Confirmar Cadastro”.
-  7. O Sistema confirma a filiação e fornece o número de filiado.
-- **Fluxo Alternativo:** 
-  - **6.a** Dados inválidos foram fornecidos.
-    - O sistema informa o erro e retorna ao passo 3.
-  - **6.b** Dados obrigatórios não foram fornecidos.
-    - O sistema solicita os dados e retorna ao passo 3.
-- **Pós-condições:** O sistema emite a carteira de filiado.
-- **Requisitos não-funcionais:** E1-1. Usabilidade, E1-2. Confiabilidade
+## Formulário de Casos de Uso
+
+| Caso de Uso | E1 - Adicionar Aluno |
+|-|-|
+| Descrição | Registra dados do aluno no sistema |
+| Atores | Primário: Secretário <br>Secundário: Aluno, Professor |
+| Prioridade | Alta |
+| Risco | Baixo |
+| Pre-condições | 1. O secretário está com o sistema iniciado na tela principal. <br> 2. A taxa de filiação já foi paga.|
+| Trigger | O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação |
+| Fluxo de Eventos | 1. O Aluno ou Professor solicita filiação de um aluno. <br> 2. O Secretário seleciona a opção “Cadastrar Aluno” no sistema. <br> 3. O Sistema exibe a tela de cadastro de alunos. <br> 4. O Aluno ou Professor fornece os dados do aluno. <br> 5. O Secretário insere os dados no sistema. <br> 6. O Secretário seleciona a opção “Confirmar Cadastro”. <br> 7. O Sistema confirma a filiação e fornece o número de filiado.|
+| Fluxo Alternativo | 6.a Dados inválidos foram fornecidos <br> 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br> 6.a.2 Retorna para o passo 3. <br> 6.b Dados obrigatórios não foram fornecidos <br> 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br> 6.b.2 Retorna para o passo 3.6.a Dados inválidos foram fornecidos <br> 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br> 6.a.2 Retorna para o passo 3. <br> 6.b Dados obrigatórios não foram fornecidos <br> 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br> 6.b.2 Retorna para o passo 3.|
+| Pós-condições | 1. O Sistema emitir carteira de filiado |
+| Requisitos não-funcionais relacionados | E1-1. Usabilidade <br> E1-2. Confiabilidade |
 
 ---
 
-## Caso de Uso E2 - Buscar Aluno
-- **Descrição:** Pesquisa por alunos cadastrados.
-- **Ator Primário:** Secretário
-- **Prioridade:** Alta
-- **Risco:** Baixo
-- **Pre-condições:** 
-  - Já existem alunos cadastrados no sistema.
-  - O secretário sabe dados do aluno a ser buscado.
-- **Trigger:** O secretário necessita dos dados de um aluno.
-- **Fluxo de Eventos:**
-  1. O Secretário seleciona “Pesquisar Aluno” no sistema.
-  2. O Sistema exibe a tela de busca.
-  3. O Secretário fornece dados sobre o aluno.
-  4. O Secretário seleciona “Buscar”.
-  5. O sistema retorna uma lista de possíveis alunos.
-- **Fluxo Alternativo:** 
-  - **4.a** Nenhum aluno encontrado.
-    - O sistema informa e retorna ao passo 2.
-- **Requisitos não-funcionais:** E1-1. Performance
+| Caso de Uso | E2 - Buscar Aluno |
+|-------------|-------------------|
+| **Descrição** | Pesquisa por alunos cadastrados no sistema |
+| **Atores** | Primário: Secretário |
+| **Prioridade** | Alta |
+| **Risco** | Baixo |
+| **Pre-condições** | 1. Já existem alunos cadastrados no sistema. <br> 2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele. <br> 3. O secretário está com o sistema iniciado na tela principal. |
+| **Trigger** | O Secretário necessita dos dados de um aluno |
+| **Fluxo de Eventos** | 1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema. <br> 2. O Sistema exibe a tela de busca de alunos. <br> 3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno. <br> 4. O Secretário seleciona a opção “Buscar”. <br> 5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. |
+| **Fluxo Alternativo** | 4.a O Sistema não encontrou nenhum Aluno com os dados informados <br> 4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos; <br> 4.a.2 Retorna para o passo 2. |
+| **Pós-condições** | |
+| **Requisitos não-funcionais relacionados** | E1-1. Performance |
 
 ---
 
-## Caso de Uso E3 – Atualizar Aluno
-- **Descrição:** Atualiza dados de um aluno.
-- **Atores:** 
-  - Primário: Secretário
-  - Secundário: Aluno, Professor
-- **Prioridade:** Alta
-- **Risco:** Baixo
-- **Pre-condições:** O Secretário conhece o registro do aluno.
-- **Trigger:** Mudança nos dados do Aluno.
-- **Fluxo de Eventos:**
-  1. Selecionar “Atualizar Aluno”.
-  2. Sistema exibe tela de atualização.
-  3. Secretário fornece o número de registro.
-  4. Sistema exibe dados do Aluno.
-  5. Secretário insere novos dados.
-  6. Secretário seleciona “Atualizar Dados”.
-  7. Sistema confirma atualização.
-- **Fluxo Alternativo:** 
-  - **6.a** Dados inválidos ou obrigatórios ausentes.
-    - O sistema informa e retorna ao passo 3.
-- **Requisitos não-funcionais:** E1-1. Usabilidade, E1-2. Confiabilidade
+| Caso de Uso | E3 - Atualizar Aluno |
+|-------------|----------------------|
+| **Descrição** | Atualiza os dados pessoais de um aluno previamente cadastrado no sistema |
+| **Atores** | Primário: Secretário <br> Secundário: Aluno, Professor |
+| **Prioridade** | Alta |
+| **Risco** | Baixo |
+| **Pre-condições** | 1. O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema. <br> 2. O secretário está com o sistema iniciado na tela principal. |
+| **Trigger** | Mudanças nos dados pessoais do Aluno são notificados ao Secretário por Professor ou Aluno |
+| **Fluxo de Eventos** | 1. O Secretário seleciona a opção “Atualizar Aluno” no sistema. <br> 2. O Sistema exibe a tela de atualização de alunos. <br> 3. O Secretário fornece o número de registro do Aluno a ser atualizado. <br> 4. O Sistema exibe os dados do Aluno a ser atualizado. <br> 5. O Secretário fornece os novos dados do Aluno. <br> 6. O Secretário seleciona a opção “Atualizar Dados”. <br> 7. O Sistema confirma a atualização dos dados do Aluno. |
+| **Fluxo Alternativo** | 3.a O Secretário não sabe o número de registro do Aluno <br> 6.a Dados inválidos foram fornecidos <br> 6.b Dados obrigatórios não foram fornecidos |
+| **Pós-condições** | |
+| **Requisitos não-funcionais relacionados** | E1-1. Usabilidade <br> E1-2. Confiabilidade |
 
 ---
 
-## Caso de Uso E4 - Adicionar Professor
-- **Descrição:** Registra um professor no sistema.
-- **Atores:** 
-  - Primário: Secretário
-  - Secundário: Professor
-- **Prioridade:** Alta
-- **Risco:** Baixo
-- **Pre-condições:** O sistema está iniciado, e o Professor é autorizado.
-- **Trigger:** O Professor solicita cadastro.
-- **Fluxo de Eventos:**
-  1. O Professor solicita cadastro.
-  2. Secretário seleciona “Cadastrar Professor”.
-  3. Sistema exibe tela de cadastro de professores.
-  4. Verificação se o Professor já é aluno.
-  5. Secretário insere dados e confirma.
-  6. Sistema confirma e informa o número de filiado.
-- **Fluxo Alternativo:** 
-  - **7.a** Dados inválidos.
-    - Sistema informa erro e retorna ao passo 3.
-- **Requisitos não-funcionais:** E1-1. Usabilidade, E1-2. Confiabilidade
+| Caso de Uso | E4 - Adicionar Professor |
+|-------------|--------------------------|
+| **Descrição** | Registra um professor no sistema |
+| **Atores** | Primário: Secretário <br> Secundário: Professor |
+| **Prioridade** | Alta |
+| **Risco** | Baixo |
+| **Pre-condições** | 1. O secretário está com o sistema iniciado na tela principal. <br> 2. O Professor foi autorizado pela Federação para ministrar aulas de judô |
+| **Trigger** | O Professor solicita ao secretário sua filiação |
+| **Fluxo de Eventos** | 1. O Professor solicita seu cadastro. <br> 2. O Secretário seleciona a opção “Cadastrar Professor” no sistema. <br> 3. O Sistema exibe a tela de cadastro de professores. <br> 4. Verifica se o Professor já é aluno. <br> 5. Insere dados e confirma cadastro. <br> 6. O Sistema confirma e fornece número de filiado. |
+| **Fluxo Alternativo** | 7.a Dados inválidos foram fornecidos <br> 7.b Dados obrigatórios não foram fornecidos |
+| **Pós-condições** | |
+| **Requisitos não-funcionais relacionados** | E1-1. Usabilidade <br> E1-2. Confiabilidade |
 
 ---
 
-## Caso de Uso E5 - Buscar Professor
-- **Descrição:** Pesquisa por professores.
-- **Ator Primário:** Secretário
-- **Prioridade:** Alta
-- **Risco:** Baixo
-- **Pre-condições:** Professores estão cadastrados no sistema.
-- **Trigger:** Secretário necessita dados do professor.
-- **Fluxo de Eventos:** 
-  - Similar ao “Buscar Aluno”, com campos específicos de Professor.
-- **Requisitos não-funcionais:** E1-1. Performance
+| Caso de Uso | E5 - Buscar Professor |
+|-------------|-----------------------|
+| **Descrição** | Pesquisa por professores cadastrados no sistema |
+| **Atores** | Primário: Secretário |
+| **Prioridade** | Alta |
+| **Risco** | Baixo |
+| **Pre-condições** | 1. Já existem professores cadastrados no sistema. <br> 2. O secretário já sabe qual professor vai buscar e alguns dados sobre ele. <br> 3. O secretário está com o sistema iniciado na tela principal. |
+| **Trigger** | O Secretário necessita dos dados de um professor |
+| **Fluxo de Eventos** | 1. O Secretário seleciona a opção “Pesquisar Professor” no sistema. <br> 2. O Sistema exibe a tela de busca de professores. <br> 3. O Secretário fornece os dados conhecidos sobre o professor. <br> 4. Seleciona “Buscar” e recebe a lista de professores. |
+| **Fluxo Alternativo** | 4.a Nenhum professor encontrado com os dados fornecidos |
+| **Pós-condições** | |
+| **Requisitos não-funcionais relacionados** | E1-1. Performance |
 
 ---
 
-## Caso de Uso E6 – Atualizar Professor
-- **Descrição:** Atualiza dados de um professor.
-- **Atores:** 
-  - Primário: Secretário
-  - Secundário: Professor
-- **Prioridade:** Alta
-- **Risco:** Baixo
-- **Pre-condições:** Secretário conhece o registro do professor.
-- **Trigger:** Mudança nos dados do Professor.
-- **Fluxo de Eventos:** Similar ao “Atualizar Aluno”, com campos específicos de Professor.
-- **Requisitos não-funcionais:** E1-1. Usabilidade, E1-2. Confiabilidade
+| Caso de Uso | E6 - Atualizar Professor |
+|-------------|--------------------------|
+| **Descrição** | Atualiza os dados pessoais de um professor previamente cadastrado |
+| **Atores** | Primário: Secretário <br> Secundário: Professor |
+| **Prioridade** | Alta |
+| **Risco** | Baixo |
+| **Pre-condições** | 1. Secretário conhece o registro do professor. <br> 2. Sistema iniciado |
+| **Trigger** | Mudanças nos dados do professor são notificados |
+| **Fluxo de Eventos** | Similar ao caso "Atualizar Aluno" |
+| **Pós-condições** | |
+| **Requisitos não-funcionais relacionados** | E1-1. Usabilidade <br> E1-2. Confiabilidade |
 
 ---
 
-## Caso de Uso E7 - Adicionar Entidade
-- **Descrição:** Registra uma nova entidade.
-- **Ator Primário:** Secretário
-- **Prioridade:** Alta
-- **Risco:** Baixo
-- **Pre-condições:** O sistema está iniciado.
-- **Trigger:** Nova entidade oferece aulas de judô.
-- **Fluxo de Eventos:** Similar ao “Adicionar Aluno” e “Adicionar Professor”.
-- **Requisitos não-funcionais:** E1-1. Usabilidade, E1-2. Confiabilidade
+| Caso de Uso | E7 - Adicionar Entidade |
+|-------------|-------------------------|
+| **Descrição** | Registra uma nova entidade |
+| **Atores** | Primário: Secretário |
+| **Prioridade** | Alta |
+| **Risco** | Baixo |
+| **Pre-condições** | Sistema iniciado |
+| **Trigger** | Nova entidade oferece prática de Judô |
+| **Fluxo de Eventos** | Similar ao “Adicionar Aluno” e “Adicionar Professor” |
+| **Pós-condições** | |
+| **Requisitos não-funcionais relacionados** | E1-1. Usabilidade <br> E1-2. Confiabilidade |
 
 ---
 
-## Caso de Uso E8 - Buscar Entidade
-- **Descrição:** Pesquisa por entidades cadastradas.
-- **Ator Primário:** Secretário
-- **Prioridade:** Alta
-- **Risco:** Baixo
-- **Pre-condições:** Entidades estão cadastradas no sistema.
-- **Trigger:** Necessidade de dados da entidade.
-- **Fluxo de Eventos:** Similar ao “Buscar Aluno” e “Buscar Professor”.
-- **Requisitos não-funcionais:** E1-1. Performance
+| Caso de Uso | E8 - Buscar Entidade |
+|-------------|----------------------|
+| **Descrição** | Pesquisa por entidades cadastradas |
+| **Atores** | Primário: Secretário |
+| **Prioridade** | Alta |
+| **Risco** | Baixo |
+| **Pre-condições** | Entidades cadastradas no sistema |
+| **Trigger** | Necessidade de dados da entidade |
+| **Fluxo de Eventos** | Similar ao “Buscar Aluno” |
+| **Pós-condições** | |
+| **Requisitos não-funcionais relacionados** | E1-1. Performance |
 
 ---
 
-## Caso de Uso E9 – Atualizar Entidade
-- **Descrição:** Atualiza dados de uma entidade.
-- **Ator Primário:** Secretário
-- **Prioridade:** Alta
-- **Risco:** Baixo
-- **Pre-condições:** Sistema iniciado, entidade cadastrada.
-- **Trigger:** Mudança nos dados da entidade.
-- **Fluxo de Eventos:** Similar ao “Atualizar Aluno” e “Atualizar Professor”.
-- **Requisitos não-funcionais:** E1-1. Usabilidade, E1-2. Integridade de Dados
+| Caso de Uso | E9 - Atualizar Entidade |
+|-------------|-------------------------|
+| **Descrição** | Atualiza dados de uma entidade |
+| **Atores** | Primário: Secretário |
+| **Prioridade** | Alta |
+| **Risco** | Baixo |
+| **Pre-condições** | Sistema iniciado, entidade cadastrada |
+| **Trigger** | Mudança nos dados da entidade |
+| **Fluxo de Eventos** | Similar ao “Atualizar Aluno” |
+| **Pós-condições** | |
+| **Requisitos não-funcionais relacionados** | E1-1. Usabilidade <br> E1-2. Integridade de Dados |
+
+
+
+
