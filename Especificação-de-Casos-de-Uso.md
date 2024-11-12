@@ -73,7 +73,7 @@
 | **Pre-condições** | 1. O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema. <br> 2. O secretário está com o sistema iniciado na tela principal. |
 | **Trigger** | Mudanças nos dados pessoais do Aluno são notificados ao Secretário por Professor ou Aluno |
 | **Fluxo de Eventos** | 1. O Secretário seleciona a opção “Atualizar Aluno” no sistema. <br> 2. O Sistema exibe a tela de atualização de alunos. <br> 3. O Secretário fornece o número de registro do Aluno a ser atualizado. <br> 4. O Sistema exibe os dados do Aluno a ser atualizado. <br> 5. O Secretário fornece os novos dados do Aluno. <br> 6. O Secretário seleciona a opção “Atualizar Dados”. <br> 7. O Sistema confirma a atualização dos dados do Aluno. |
-| **Fluxo Alternativo** | 3.a O Secretário não sabe o número de registro do Aluno <br> 6.a Dados inválidos foram fornecidos <br> 6.b Dados obrigatórios não foram fornecidos |
+| **Fluxo Alternativo** | 3.a. O Secretário não sabe o número de registro do Aluno <br> 3.a.1 O Secretário seleciona a opção “Procurar Aluno”  <br> 3.a.2 O Sistema mostra a tela de busca de alunos; <br> 3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno; <br> 3.a.4 O Secretário seleciona a opção “Buscar”; <br> 3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. <br> 3.a.6 O Secretário seleciona o Aluno que está procurando <br> 6.a Dados inválidos foram fornecidos <br> 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br> 6.a.2 Retorna para o passo 3. <br> 6.b Dados obrigatórios não foram fornecidos <br> 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br> 6.b.2 Retorna para o passo 3.|
 | **Pós-condições** | |
 | **Requisitos não-funcionais relacionados** | E1-1. Usabilidade <br> E1-2. Confiabilidade |
 
@@ -87,8 +87,8 @@
 | **Risco** | Baixo |
 | **Pre-condições** | 1. O secretário está com o sistema iniciado na tela principal. <br> 2. O Professor foi autorizado pela Federação para ministrar aulas de judô |
 | **Trigger** | O Professor solicita ao secretário sua filiação |
-| **Fluxo de Eventos** | 1. O Professor solicita seu cadastro. <br> 2. O Secretário seleciona a opção “Cadastrar Professor” no sistema. <br> 3. O Sistema exibe a tela de cadastro de professores. <br> 4. Verifica se o Professor já é aluno. <br> 5. Insere dados e confirma cadastro. <br> 6. O Sistema confirma e fornece número de filiado. |
-| **Fluxo Alternativo** | 7.a Dados inválidos foram fornecidos <br> 7.b Dados obrigatórios não foram fornecidos |
+| **Fluxo de Eventos** | 1. O Professor solicita seu cadastro; <br> 2. O Secretário seleciona a opção “Cadastrar Professor” no sistema; <br> 3. O Sistema exibe a tela de cadastro de professores; <br> 4. Se o Professor já tem registro no Sistema como Aluno <br> 4.1 O Secretário seleciona a opção “Buscar Filiado”; <br> 4.2 O Sistema mostra a tela de busca de filiados; <br> 4.3 O Secretário informa os dados que sabe sobre o Professor; <br> 4.4 O Secretário seleciona a opção “Buscar” <br> 4.5 O Sistema mostra uma lista de possíveis Professores; <br> 4.6 O Secretário seleciona o professor que está procurando; <br> 5. Senão <br> 5.1 O Secretário insere os dados do Professor ao Sistema; <br> 6. O Secretário insere as Entidades em que o professor ministra aulas; <br> 7. O Secretário seleciona a opção “Confirmar Cadastro”; <br> 8. O Sistema confirma o cadastro do Professor e informa o número de filiado do mesmo; |
+| **Fluxo Alternativo** | 4.4.a O Sistema não encontra nenhum Professor <br> 4.4.a.1 O Sistema informa que não encontrou nenhum resultado para aquela busca; <br> 4.4.a.1 Retorna para o passo 4.2 <br> 7.a Dados inválidos foram fornecidos <br> 7.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br> 7.a.2 Retorna para o passo 3. <br> 7.b Dados obrigatórios não foram fornecidos <br> 7.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br> 7.b.2 Retorna para o passo 3. |
 | **Pós-condições** | |
 | **Requisitos não-funcionais relacionados** | E1-1. Usabilidade <br> E1-2. Confiabilidade |
 
@@ -101,9 +101,9 @@
 | **Prioridade** | Alta |
 | **Risco** | Baixo |
 | **Pre-condições** | 1. Já existem professores cadastrados no sistema. <br> 2. O secretário já sabe qual professor vai buscar e alguns dados sobre ele. <br> 3. O secretário está com o sistema iniciado na tela principal. |
-| **Trigger** | O Secretário necessita dos dados de um professor |
-| **Fluxo de Eventos** | 1. O Secretário seleciona a opção “Pesquisar Professor” no sistema. <br> 2. O Sistema exibe a tela de busca de professores. <br> 3. O Secretário fornece os dados conhecidos sobre o professor. <br> 4. Seleciona “Buscar” e recebe a lista de professores. |
-| **Fluxo Alternativo** | 4.a Nenhum professor encontrado com os dados fornecidos |
+| **Trigger** | O Secretário necessecita dos dados de um professor; Atualização de professor; |
+| **Fluxo de Eventos** | 1. O Secretário seleciona a opção “Pesquisar Professor” no sistema; <br> 2. O Sistema exibe a tela de busca de professores; <br> 3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor; <br> 4. O Secretário seleciona a opção “Buscar”; <br> 5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando. |
+| **Fluxo Alternativo** | 4.a O Sistema não encontrou nenhum Professor com os dados informados <br> 4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos; <br> 4.a.2 Retorna para o passo 2. |
 | **Pós-condições** | |
 | **Requisitos não-funcionais relacionados** | E1-1. Performance |
 
