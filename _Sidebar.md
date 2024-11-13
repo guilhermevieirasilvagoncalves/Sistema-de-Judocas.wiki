@@ -10,3 +10,4 @@
 * [📋Diagrama de Classes de Domínio](https://github.com/guilhermevieirasilvagoncalves/Sistema-de-Judocas/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio)
 * [🗂️Diagrama de Domínio](https://github.com/guilhermevieirasilvagoncalves/Sistema-de-Judocas/wiki/Diagrama-de-Dom%C3%ADnio)
 * [🗣️Diagrama de Comunicação](https://github.com/guilhermevieirasilvagoncalves/Sistema-de-Judocas/wiki/Diagrama-de-Comunica%C3%A7%C3%A3o)
+* [👥Diagrama Entidade-Relacionamento](https://github.com/guilhermevieirasilvagoncalves/Sistema-de-Judocas/wiki/Diagrama-Entidade%E2%80%90Relacionamento)
