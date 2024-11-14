@@ -143,7 +143,16 @@
 | **Pós-condição**  | Exibe dados da entidade  | Erro: entidade não encontrada, solicita nova pesquisa |
 
 
+### CSU | E9 - Atualizar Entidade
 
+#### Tabela de Cenário
+
+|Cenários|Sequência||
+|-|-|-|
+|Cenário 01|Fluxo Principal||
+|Cenário 02|Fluxo Principal|Fluxo Alterativo 3.a|
+|Cenário 03|Fluxo Principal|Fluxo Alterativo 6.a|
+|Cenário 04|Fluxo Principal|Fluxo Alterativo 6.b|
 
 #### Tabela de Decisão
 
