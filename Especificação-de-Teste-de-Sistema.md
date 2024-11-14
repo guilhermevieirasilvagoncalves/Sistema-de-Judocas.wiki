@@ -17,6 +17,7 @@
 | **Dados do Aluno**| Válidos               | Inválidos                               | Faltando                                      |
 | **Pós-condição**  | Cadastrado            | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento dos campos obrigatórios |
 
+***
 
 ### CSU | E2 - Buscar Aluno
 
@@ -34,6 +35,7 @@
 | **Dados do Aluno**| Encontrado             | Não encontrado                          |
 | **Pós-condição**  | Exibe dados do aluno   | Erro: aluno não encontrado, solicita nova pesquisa |
 
+***
 
 ### CSU | E3 – Atualizar Aluno
 
@@ -53,6 +55,7 @@
 | **Dados do Aluno** | Localizado e válidos     | Não localizado                    | Inválidos                               | Faltando                                      |
 | **Pós-condição**   | Atualização confirmada   | Erro: aluno não encontrado        | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento obrigatório |
 
+***
 
 ### CSU | E4 - Adicionar Professor
 
@@ -72,6 +75,8 @@
 | **Dados do Professor** | Encontrado e válidos | Não encontrado                       | Inválidos                               | Faltando                                      |
 | **Pós-condição**  | Professor cadastrado     | Erro: professor não encontrado     | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento dos campos obrigatórios |
 
+***
+
 ### CSU | E5 - Buscar Professor
 
 #### Tabela de Cenário
@@ -88,6 +93,7 @@
 | **Dados do Professor** | Encontrado           | Não encontrado                          |
 | **Pós-condição**  | Exibe dados do professor | Erro: professor não encontrado, solicita nova pesquisa |
 
+***
 
 ### CSU | E6 – Atualizar Professor
 
@@ -107,6 +113,7 @@
 | **Dados do Professor** | Localizado e válidos | Não localizado                    | Inválidos                               | Faltando                                      |
 | **Pós-condição**   | Atualização confirmada   | Erro: professor não encontrado    | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento obrigatório |
 
+***
 
 ### CSU | E7 - Adicionar Entidade
 
@@ -125,6 +132,7 @@
 | **Dados da Entidade** | Dados válidos         | Dados duplicados                   | Dados inválidos                         | Faltando                                      |
 | **Pós-condição**  | Entidade cadastrada      | Erro: entidade já cadastrada      | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento dos campos obrigatórios |
 
+***
 
 ### CSU | E8 - Buscar Entidade
 
@@ -142,6 +150,7 @@
 | **Dados da Entidade** | Encontrada           | Não encontrada                          |
 | **Pós-condição**  | Exibe dados da entidade  | Erro: entidade não encontrada, solicita nova pesquisa |
 
+***
 
 ### CSU | E9 - Atualizar Entidade
 
