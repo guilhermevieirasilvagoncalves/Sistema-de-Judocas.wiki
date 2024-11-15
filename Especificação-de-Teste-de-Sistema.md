@@ -216,6 +216,45 @@
 | **Dados do Professor** | Localizado e válidos | Não localizado                    | Inválidos                               | Faltando                                      |
 | **Pós-condição**   | Atualização confirmada   | Erro: professor não encontrado    | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento obrigatório |
 
+#### Roteiro de Teste
+
+##### Cenário 01
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de atualização:
+   - Inserir número de registro do professor.
+   - Inserir novos dados válidos.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema confirma a atualização.
+
+##### Cenário 02
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de consulta:
+   - Clicar em "Procurar Professor"
+   - Inserir informações conhecidas sobre o aluno.
+   - Clicar em "Buscar".
+3. Verificar se o sistema retorna uma lista com os possíveis professor.
+
+
+##### Cenário 03
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de atualização:
+   - Inserir número de registro do professor.
+   - Inserir dados inválidos.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema exibe uma mensagem de erro solicitando correção dos dados.
+
+##### Cenário 04
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de atualização:
+   - Inserir número de registro do professor.
+   - Omitir dados obrigatórios.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema exibe uma mensagem de erro solicitando preenchimento dos dados obrigatórios.
+
 ***
 
 ### CSU | E7 - Adicionar Entidade
