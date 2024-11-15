@@ -159,6 +159,33 @@
 | **Dados do Professor** | Encontrado e válidos | Não encontrado                       | Inválidos                               | Faltando                                      |
 | **Pós-condição**  | Professor cadastrado     | Erro: professor não encontrado     | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento dos campos obrigatórios |
 
+##### Cenário 02
+
+1. Buscar um professor inexistente.
+2. Executar o teste de busca:
+   - Inserir dados de um professor não cadastrado.
+   - Clicar em "Buscar".
+3. Verificar se o sistema informa que o professor não foi encontrado.
+
+##### Cenário 03
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de atualização:
+   - Inserir número de registro do professor.
+   - Inserir dados inválidos.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema exibe uma mensagem de erro solicitando correção dos dados.
+
+##### Cenário 04
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de atualização:
+   - Inserir número de registro do professor.
+   - Omitir dados obrigatórios.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema exibe uma mensagem de erro solicitando preenchimento dos dados obrigatórios.
+
+
 ***
 
 ### CSU | E5 - Buscar Professor
