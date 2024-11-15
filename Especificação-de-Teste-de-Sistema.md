@@ -98,7 +98,7 @@
 | Tabela de Decisão  | Cenário 01               | Cenário 02                        | Cenário 03                              | Cenário 04                                    |
 |--------------------|--------------------------|-----------------------------------|-----------------------------------------|-----------------------------------------------|
 | **Dados do Aluno** | Localizado e válidos     | Não localizado                    | Inválidos                               | Faltando                                      |
-| **Pós-condição**   | Atualização confirmada   | Erro: aluno não encontrado        | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento obrigatório |
+| **Pós-condição**   | Atualização confirmada   | Procura Aluno com outros dados        | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento obrigatório |
 
 #### Roteiro de Teste
 
@@ -356,7 +356,7 @@
 | Tabela de Decisão  | Cenário 01               | Cenário 02                        | Cenário 03                              | Cenário 04                                    |
 |--------------------|--------------------------|-----------------------------------|-----------------------------------------|-----------------------------------------------|
 | **Dados da Entidade** | Localizada e válidos | Não localizada                    | Inválidos                               | Faltando                                      |
-| **Pós-condição**   | Atualização confirmada   | Erro: entidade não encontrada     | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento obrigatório |
+| **Pós-condição**   | Atualização confirmada   | Procura Entidade com outros dados     | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento obrigatório |
 
 #### Roteiro de Teste
 
