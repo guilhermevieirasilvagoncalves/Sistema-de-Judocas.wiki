@@ -357,3 +357,45 @@
 |--------------------|--------------------------|-----------------------------------|-----------------------------------------|-----------------------------------------------|
 | **Dados da Entidade** | Localizada e válidos | Não localizada                    | Inválidos                               | Faltando                                      |
 | **Pós-condição**   | Atualização confirmada   | Erro: entidade não encontrada     | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento obrigatório |
+
+#### Roteiro de Teste
+
+##### Cenário 01
+
+1. Assegurar que a entidade está cadastrada.
+2. Executar o teste de atualização:
+   - Inserir número de registro da entidade.
+   - Inserir novos dados válidos.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema confirma a atualização.
+
+##### Cenário 02
+
+1. Assegurar que a entidade está cadastrado.
+2. Executar o teste de consulta:
+   - Clicar em "Procurar Entidade"
+   - Inserir informações conhecidas sobre a entidade.
+   - Clicar em "Buscar".
+3. Verificar se o sistema retorna uma lista com os possíveis entidade.
+
+
+##### Cenário 03
+
+1. Assegurar que a entidade está cadastrado.
+2. Executar o teste de atualização:
+   - Inserir número de registro da entidade.
+   - Inserir dados inválidos.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema exibe uma mensagem de erro solicitando correção dos dados.
+
+##### Cenário 04
+
+1. Assegurar que a entidade está cadastrado.
+2. Executar o teste de atualização:
+   - Inserir número de registro da entidade.
+   - Omitir dados obrigatórios.
+   - Clicar em "Atualizar Dados".
+3. Verificar se o sistema exibe uma mensagem de erro solicitando preenchimento dos dados obrigatórios.
+
+
+
