@@ -177,6 +177,25 @@
 | **Dados do Professor** | Encontrado           | Não encontrado                          |
 | **Pós-condição**  | Exibe dados do professor | Erro: professor não encontrado, solicita nova pesquisa |
 
+#### Roteiro de Teste
+
+##### Cenário 01
+
+1. Assegurar que o professor está cadastrado.
+2. Executar o teste de busca com dados válidos:
+   - Inserir dados do professor.
+   - Clicar em "Buscar".
+3. Verificar se o sistema exibe a lista de possíveis professor.
+
+
+##### Cenário 02
+
+1. Buscar um professor inexistente.
+2. Executar o teste de busca:
+   - Inserir dados de um professor não cadastrado.
+   - Clicar em "Buscar".
+3. Verificar se o sistema informa que o professor não foi encontrado.
+
 ***
 
 ### CSU | E6 – Atualizar Professor
