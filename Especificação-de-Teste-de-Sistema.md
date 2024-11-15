@@ -274,6 +274,33 @@
 | **Dados da Entidade** | Dados válidos         | Dados duplicados                   | Dados inválidos                         | Faltando                                      |
 | **Pós-condição**  | Entidade cadastrada      | Erro: entidade já cadastrada      | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento dos campos obrigatórios |
 
+#### Roteiro de Teste
+
+##### Cenário 01
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Executar o teste com dados válidos:
+   - Clicar em "Cadastrar Entidade"
+   - Inserir os dados da entidade.
+   - Clicar em "Confirmar cadastro".
+3. Verificar se o sistema confirma o cadastro da entidade.
+
+##### Cenário 02
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Executar o teste com dados inválidos:
+   - Inserir dados inválidos.
+   - Clicar em "Confirmar cadastro".
+3. Verificar se o sistema exibe uma mensagem de erro solicitando dados válidos.
+
+##### Cenário 03
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Executar o teste com dados incompletos:
+   - Inserir dados, omitindo campos obrigatórios.
+   - Clicar em "Confirmar cadastro".
+3. Verificar se o sistema exibe uma mensagem de erro solicitando preenchimento dos dados obrigatórios.
+
 ***
 
 ### CSU | E8 - Buscar Entidade
@@ -291,6 +318,25 @@
 |-------------------|--------------------------|-----------------------------------------|
 | **Dados da Entidade** | Encontrada           | Não encontrada                          |
 | **Pós-condição**  | Exibe dados da entidade  | Erro: entidade não encontrada, solicita nova pesquisa |
+
+#### Roteiro de Teste
+
+##### Cenário 01
+
+1. Assegurar que a entidade está cadastrado.
+2. Executar o teste de busca com dados válidos:
+   - Inserir dados da entidade.
+   - Clicar em "Buscar".
+3. Verificar se o sistema exibe a lista de possíveis entidades.
+
+
+##### Cenário 02
+
+1. Buscar uma entidade inexistente.
+2. Executar o teste de busca:
+   - Inserir dados de uma entidade não cadastrado.
+   - Clicar em "Buscar".
+3. Verificar se o sistema informa que a entidade não foi encontrada.
 
 ***
 
