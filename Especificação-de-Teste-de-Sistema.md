@@ -147,19 +147,41 @@
 
 |Cenários|Sequência||
 |-|-|-|
-|Cenário 01|Fluxo Principal||
-|Cenário 02|Fluxo Principal|Fluxo Alterativo 4.4.a|
-|Cenário 03|Fluxo Principal|Fluxo Alterativo 7.a|
-|Cenário 04|Fluxo Principal|Fluxo Alterativo 7.b|
+|Cenário 01|Fluxo Principal 4||
+|Cenário 02|Fluxo Principal 5||
+|Cenário 03|Fluxo Principal|Fluxo Alterativo 4.4.a|
+|Cenário 04|Fluxo Principal|Fluxo Alterativo 7.a|
+|Cenário 05|Fluxo Principal|Fluxo Alterativo 7.b|
 
 #### Tabela de Decisão
 
-| Tabela de Decisão | Cenário 01               | Cenário 02                        | Cenário 03                              | Cenário 04                                    |
-|-------------------|--------------------------|-----------------------------------|-----------------------------------------|-----------------------------------------------|
-| **Dados do Professor** | Encontrado e válidos | Não encontrado                       | Inválidos                               | Faltando                                      |
-| **Pós-condição**  | Professor cadastrado     | Erro: professor não encontrado     | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento dos campos obrigatórios |
+| Tabela de Decisão | Cenário 01               | Cenário 02                        | Cenário 03                              | Cenário 04      | Cenário 05                             |
+|-------------------|--------------------------|-----------------------------------|-----------------------------------------|-----------------------------------------------|-----------------------------------------------|
+| **Cadastro como Aluno**| Sim | Não | Sim | Sim ou Não | Sim ou Não |
+| **Dados do Professor** | Encontrado e válidos | Encontrado e válidos | Não encontrado                       | Inválidos                               | Faltando                                      |
+| **Pós-condição**  | Professor cadastrado   | Professor cadastrado | Erro: professor não encontrado     | Erro: dados inválidos, solicita correção | Erro: faltando dados, solicita preenchimento dos campos obrigatórios |
 
-##### Cenário 02
+#### Cenário 01
+
+1. Assegurar que o Professor não esteja cadastrado como professor e que já tenha registro como Aluno.
+2. Executar o teste com dados válidos:
+   - Clicar em "Buscar Filiado".
+   - Inserir os dados do professor.
+   - Clicar em "Buscar".
+   - Selecinar o professor que está procurando
+   - Inserir as Entidades em que o professor ministra aulas
+   - Clicar em "Confirmar Cadastro"
+3. Verificar se o sistema confirma a filiação e fornece o número de filiado.
+
+#### Cenário 02
+
+1. Assegurar que o Professor não esteja cadastrado como professor e que não tenha registro como Aluno.
+2. Executar o teste com dados válidos:
+   - Inserir as Entidades em que o professor ministra aulas
+   - Clicar em "Confirmar Cadastro"
+3. Verificar se o sistema confirma a filiação e fornece o número de filiado.
+
+##### Cenário 03
 
 1. Buscar um professor inexistente.
 2. Executar o teste de busca:
@@ -167,7 +189,7 @@
    - Clicar em "Buscar".
 3. Verificar se o sistema informa que o professor não foi encontrado.
 
-##### Cenário 03
+##### Cenário 04
 
 1. Assegurar que o professor está cadastrado.
 2. Executar o teste de atualização:
@@ -176,7 +198,7 @@
    - Clicar em "Atualizar Dados".
 3. Verificar se o sistema exibe uma mensagem de erro solicitando correção dos dados.
 
-##### Cenário 04
+##### Cenário 05
 
 1. Assegurar que o professor está cadastrado.
 2. Executar o teste de atualização:
